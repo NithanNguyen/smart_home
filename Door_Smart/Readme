@@ -1,0 +1,11 @@
+# Smart Door 
+# Đây là repo cho Module thiết kế cửa thông minh
+# Để chạy được bạn cần tải các thư viện sau cho chương trình:
+# include <LiquidCrystal_I2C.h> //Thu vien lcd
+# include <Keypad.h>
+# include <ESP32Servo.h>
+# Sau khi tải xong các thư viện, bạn có thể bấm chạy thử để xem code có chạy được không? 
+# Tùy vào loại chip mà bạn mua bạn có thể thay đổi các khai báo chân trong code để phù hợp với loại Kit của bạn.
+# Để kết nối LCD thì chân SDA & SCL cần nối với GPIO 21, 22.
+# Động cơ servor và Keypass bạn có thể khai báo và thử với bất kỳ chân nào?
+# Để chạy với ESP32, bạn hãy vào mục source và chọn file main.cpp để xem code nhé!!!
